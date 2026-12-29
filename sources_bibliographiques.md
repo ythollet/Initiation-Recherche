@@ -10,4 +10,5 @@
 | ACM Digital Library | https://dl.acm.org/ | Particulièrement pertinent pour les biais algorithmiques. |
 
 | Membre | URL | Synthèse |
+|---|---|---|
 | Yanis  | https://www.ibm.com/fr-fr/think/topics/ai-bias | ... |
