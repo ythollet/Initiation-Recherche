@@ -18,15 +18,15 @@
   - biais structurel: les hypothèses de conception sont inadaptées à la réalité
   - biais de surajustement ou sous-ajustement: le modèle colle trop aux données d’entraînement ou, au contraire, reste trop simpliste
   - biais d’optimisation et de robustesse: affectent la capacité du modèle à performer dans des conditions variables
-  - biais de régularisation: influencent la complexité des prédictions.
+  - biais de régularisation: résulte d'une régularisation inadaptée qui, en limitant la complexité du modèle, peut entraîner la perte de caractéristiques pertinentes et désavantager certains sous-groupes.
   - biais d’hyperparamètres ou de seuil de décision: peut privilégier arbitrairement certaines caractéristiques
   - biais de calibration: altère la fiabilité des probabilités estimées
   - biais d’agrégation: lorsque des hypothèses incorrectes sur des individus ou des sous-groupes sont formulées sur la base d’observations de l’ensemble de la population
 
 - **3. Biais liés au contexte de déploiement (Dans quelles conditions fonctionne-t-elle ?):**
-  - biais temporel: utilise des données obsolètes, inadaptées aux nouvelles tendances
+  - biais temporel: survient lorsque les données d'entraînement ou les hypothèses initiales du modèle deviennent inadaptées à l'évolution de la réalité au fil du temps.
   - biais d’exposition: les prédictions de l’IA influencent les futures données d’entraînement, renforçant les distorsions initiales (crée un cercle vicieux)
-  - biais contextuels: relèvent de l’environnement socio-technique dans lequel l’IA est déployée
+  - biais contextuels: prise en compte insuffisante des spécificités individuelles ou de l'environnement sociotechnique dans lequel l'IA est déployée.
 
 - **4. Biais liés aux interactions humaines (Comment ses résultats sont-ils exploités ?):**
   - biais d’utilisation: l’interface ou la présentation des résultats oriente subtilement les décisions des utilisateurs
@@ -36,7 +36,7 @@
 
 - **5. Biais liés aux facteurs sociaux, institutionnels et éthiques (Dans quel environnement s'inscrit-elle ?):**
   - biais institutionnel: découle des politiques ou cultures organisationnelles qui façonnent l’implémentation des outils
-  - biais d'acceptabilité (perception sociale): influence l’adoption par les professionnels ou patients, tandis que les contraintes légales restreignent les possibilités d’innovation
+  - biais d'acceptabilité (perception sociale): influence l’adoption par les professionnels ou patients
   - biais éthiques: soulèvent des questions sur la responsabilité des décisions automatisées
   - biais de transition (disparités technologiques): creusent les inégalités entre établissements
 
@@ -44,11 +44,18 @@
 
 - **Une IA qui détecte des signaux d’alerte à partir des réseaux sociaux**. Cet outil open-source extrait en temps réel les poste sur les réseaux sociaux, les scanne et émet des signaux d’alerte selon l’intensité d’un signal. Bien que prometteurs, ces systèmes montrent leurs limites, notamment de par l’usage des réseaux sociaux. Ceci induit un biais de décision contextuelle permettant à des algorithmes de polluer les données afin de minorer ou de majorer la puissance du signal. En outre, en se focalisant sur des messages principalement anglo-saxons, un biais de sélection existe dans cette guerre opposant des communautés slaves et russophones. L’intervention humaine reste donc ici nécessaire pour valider les résultats et recouper les sources.
 
+| Élément |	Description |
+|---|---|
+| Application	| Détection de signaux d'alerte sur les réseaux sociaux |
+| Biais de sélection | Prédominance des messages anglophones |
+| Biais de décision contextuelle | Manipulation des signaux par des publications artificielles|
+| Conséquence	| Signaux d'alerte potentiellement trompeurs |
+|Solution |	Vérification humaine et recoupement des sources |
+
 
 **C - Stratégies et bonnes pratiques**
 
 | Objectif | Action |
 |---| --- |
-| Améliorer la représentativité et la pertinence des résultats | Diversifier les sources de données et actualiser régulièrement les bases utilisées par les systèmes d’IA. Par exemple, en permettant au modèle principal d’être exposé à des données provenant de diverses sources en fusionnant les résultats de divers modèles |
-| Améliorer la représentativité | Compenser les sous-groupes sous-représentés en dupliquant les échantillons initiaux|
-| Augmenter la diversité des ensembles de données | Modifier les informations sur les données existantes ou générer des données synthétiques|
+| Limiter les conclusions erronées | Vérifier les résultats et recouper les sources |
+| Garantir une interprétation correcte des résultats | Se former au fonctionnement, aux limites et aux biais de l'IA |
